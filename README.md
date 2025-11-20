@@ -1,2 +1,2 @@
 
-# Depth-Gide-Robust-VIO
+# Depth-Guided-Robust-VIO
